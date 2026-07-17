@@ -1,0 +1,16 @@
+From: support@paypa1-security.com
+
+Subject: Urgent! Your account will be suspended
+
+Dear Customer,
+
+We noticed suspicious activity in your account.
+
+Please verify your account immediately:
+
+http://paypal-secure-login.xyz
+
+Failure to verify within 24 hours will result in account suspension.
+
+Thank you,
+Security Team

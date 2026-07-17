@@ -1,0 +1,26 @@
+Starting Nmap 7.94
+
+Nmap scan report for 192.168.1.10
+
+PORT     STATE SERVICE
+
+22/tcp   open  ssh
+
+80/tcp   open  http
+
+443/tcp  open  https
+
+3306/tcp open  mysql
+
+Service Info:
+
+OpenSSH 8.2
+Apache 2.4.41
+MySQL 5.7
+
+Vulnerabilities:
+
+CVE-2023-12345
+CVSS: 8.7
+
+Weak SSH configuration detected.
